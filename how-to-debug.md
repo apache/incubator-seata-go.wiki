@@ -1,4 +1,4 @@
-&emsp;&emsp;目前 seata-golang 版本，已经实现基于内存的事务数据管理（session manager），client 端已经实现 TCC 模式。AT 模式的实现还有些细节没有考虑好，比如 sql 解析，主键如何处理等；metrics 收集器还未考虑；从配置中心读取配置等。这些问题，都是值得思考并参与贡献的。
+&emsp;&emsp;目前 seata-golang 版本，已经实现基于内存和DB的事务数据管理（session manager），client 端已经实现 TCC 模式。AT 模式的实现还有些细节没有考虑好，比如 sql 解析，主键如何处理等；metrics 收集器还未考虑；从配置中心读取配置等。这些问题，都是值得思考并参与贡献的。
 
 源码👇[seata-golang](https://github.com/dk-lockdown/seata-golang)
 
