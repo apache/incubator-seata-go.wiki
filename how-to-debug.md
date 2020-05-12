@@ -2,7 +2,7 @@
 
 源码👇[seata-golang](https://github.com/dk-lockdown/seata-golang)
 
-####TC Server 调试
+#### TC Server 调试
 
 + 先在 Goland 配置环境变量，配置为 config.yaml 文件的绝对路径
 
