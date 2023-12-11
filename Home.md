@@ -2,7 +2,11 @@ Welcome to the seata-golang wiki!
 
 seata 官方网址含文档：https://seata.io
  
-java版 seata：https://github.com/seata/seata
+[Architecture](https://github.com/seata/seata/wiki/Architecture)   
+[Design](https://github.com/seata/seata/wiki/Design)    
+[Test](https://github.com/seata/seata/wiki/Test)       
+[Ops](https://github.com/seata/seata/wiki/Ops)      
+[Meeting](https://github.com/seata/seata/wiki/Meeting)    
 
 
 [how to debug](https://github.com/dk-lockdown/seata-golang/wiki/how-to-debug)
