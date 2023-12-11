@@ -1,6 +1,4 @@
 Welcome to the seata-golang wiki!
-
-seata 官方网址含文档：https://seata.io
  
 [Architecture](https://github.com/seata/seata/wiki/Architecture)   
 [Design](https://github.com/seata/seata/wiki/Design)    
